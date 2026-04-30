@@ -1,4 +1,4 @@
-```sh
+```console
 $ whoami
 quinten — devops engineer, utrecht, nl
 
