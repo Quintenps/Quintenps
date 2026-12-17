@@ -1,19 +1,19 @@
 ```console
 $ whoami
-quinten — devops engineer, utrecht, nl
+quinten — platform engineer, netherlands
 
 $ cat about.txt
-7+ years in DevOps with a full-stack background.
-I understand what devs need from their infrastructure
-and build automation that makes their lives easier, not harder.
+Platform engineer with a software development background.
+I work on automation, infrastructure, and tools that help
+developers build, deliver, and run better software.
 
 $ cat focus.txt
-GitOps (IaC) · Kubernetes · CI/CD pipelines · Python automation
+Platform engineering · GitOps (IaC) · Kubernetes · CI/CD
 
 $ ls stack/
-.NET  React  AWS  Kubernetes  Python  Terraform  Docker
+.NET  React  AWS  Azure  Kubernetes  Python  Terraform  Docker
 
 $ cat links.txt
-website  →  https://quinten.dev
-x        →  https://twitter.com/quintenps
+website   →  https://quinten.dev
+x         →  https://twitter.com/quintenps
 ```
